@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "status": "CURRENT",
+  "generatedAt": "2026-11-29T16:16:43.780469-05:00",
+  "weekStart": "2026-11-29",
+  "weekEnd": "2026-12-05",
+  "source": "Fair Economy via JSON",
+  "diagnostics": [
+    {
+      "route": "json",
+      "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "attempt": 1,
+      "http": 200,
+      "bytes": 14424
+    }
+  ],
+  "events": [
+    {
+      "dateTime": "2026-11-30T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Chicago PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-11-30|09:45|Chicago PMI"
+    },
+    {
+      "dateTime": "2026-12-01T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Final Manufacturing PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-01|09:45|Final Manufacturing PMI"
+    },
+    {
+      "dateTime": "2026-12-01T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "ISM Manufacturing PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-01|10:00|ISM Manufacturing PMI"
+    },
+    {
+      "dateTime": "2026-12-01T10:00:00-05:00",
+      "category": "LABOR",
+      "title": "JOLTS Job Openings",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-01|10:00|JOLTS Job Openings"
+    },
+    {
+      "dateTime": "2026-12-01T10:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-01|10:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-01T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "ISM Manufacturing Prices",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-01|10:00|ISM Manufacturing Prices"
+    },
+    {
+      "dateTime": "2026-12-02T08:15:00-05:00",
+      "category": "LABOR",
+      "title": "ADP Non-Farm Employment Change",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-02|08:15|ADP Non-Farm Employment Change"
+    },
+    {
+      "dateTime": "2026-12-03T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Unemployment Claims",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-03|08:30|Unemployment Claims"
+    },
+    {
+      "dateTime": "2026-12-03T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Final Services PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-03|09:45|Final Services PMI"
+    },
+    {
+      "dateTime": "2026-12-03T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "ISM Services PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-03|10:00|ISM Services PMI"
+    },
+    {
+      "dateTime": "2026-12-03T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Factory Orders m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-03|10:00|Factory Orders m/m"
+    },
+    {
+      "dateTime": "2026-12-04T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Average Hourly Earnings m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-04|08:30|Average Hourly Earnings m/m"
+    },
+    {
+      "dateTime": "2026-12-04T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Non-Farm Employment Change",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-04|08:30|Non-Farm Employment Change"
+    },
+    {
+      "dateTime": "2026-12-04T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Unemployment Rate",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-04|08:30|Unemployment Rate"
+    },
+    {
+      "dateTime": "2026-12-04T10:00:00-05:00",
+      "category": "CONSUMER",
+      "title": "Prelim UoM Consumer Sentiment",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-04|10:00|Prelim UoM Consumer Sentiment"
+    },
+    {
+      "dateTime": "2026-12-04T10:00:00-05:00",
+      "category": "INFLATION",
+      "title": "Prelim UoM Inflation Expectations",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-04|10:00|Prelim UoM Inflation Expectations"
+    }
+  ]
+}
