@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0",
+  "status": "CURRENT",
+  "generatedAt": "2026-12-13T23:22:25.243161-05:00",
+  "weekStart": "2026-12-13",
+  "weekEnd": "2026-12-19",
+  "source": "Fair Economy via JSON",
+  "diagnostics": [
+    {
+      "route": "json",
+      "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "attempt": 1,
+      "http": 200,
+      "bytes": 17750
+    }
+  ],
+  "events": [
+    {
+      "dateTime": "2026-12-14T08:30:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Musalem Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-14|08:30|FOMC Member Musalem Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T07:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|07:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T08:15:00-05:00",
+      "category": "LABOR",
+      "title": "ADP Weekly Employment Change",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|08:15|ADP Weekly Employment Change"
+    },
+    {
+      "dateTime": "2026-12-15T08:30:00-05:00",
+      "category": "INFLATION",
+      "title": "Core PPI m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|08:30|Core PPI m/m"
+    },
+    {
+      "dateTime": "2026-12-15T08:30:00-05:00",
+      "category": "INFLATION",
+      "title": "PPI m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|08:30|PPI m/m"
+    },
+    {
+      "dateTime": "2026-12-15T10:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|10:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T13:15:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Williams Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|13:15|FOMC Member Williams Speaks"
+    },
+    {
+      "dateTime": "2026-12-16T08:30:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Core Retail Sales m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|08:30|Core Retail Sales m/m"
+    },
+    {
+      "dateTime": "2026-12-16T08:30:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Retail Sales m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|08:30|Retail Sales m/m"
+    },
+    {
+      "dateTime": "2026-12-16T09:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-16T09:15:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Capacity Utilization Rate",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:15|Capacity Utilization Rate"
+    },
+    {
+      "dateTime": "2026-12-16T09:15:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Industrial Production m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:15|Industrial Production m/m"
+    },
+    {
+      "dateTime": "2026-12-16T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Flash Manufacturing PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:45|Flash Manufacturing PMI"
+    },
+    {
+      "dateTime": "2026-12-16T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Flash Services PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:45|Flash Services PMI"
+    },
+    {
+      "dateTime": "2026-12-16T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Business Inventories m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|10:00|Business Inventories m/m"
+    },
+    {
+      "dateTime": "2026-12-16T10:00:00-05:00",
+      "category": "HOUSING",
+      "title": "NAHB Housing Market Index",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|10:00|NAHB Housing Market Index"
+    },
+    {
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "HOUSING",
+      "title": "Building Permits",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-17|08:30|Building Permits"
+    },
+    {
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "HOUSING",
+      "title": "Housing Starts",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-17|08:30|Housing Starts"
+    },
+    {
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "INFLATION",
+      "title": "Import Prices m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-17|08:30|Import Prices m/m"
+    },
+    {
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Unemployment Claims",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-17|08:30|Unemployment Claims"
+    },
+    {
+      "dateTime": "2026-12-17T10:00:00-05:00",
+      "category": "HOUSING",
+      "title": "Pending Home Sales m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-17|10:00|Pending Home Sales m/m"
+    },
+    {
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "CONSUMER",
+      "title": "Revised UoM Consumer Sentiment",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-18|10:00|Revised UoM Consumer Sentiment"
+    },
+    {
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "INFLATION",
+      "title": "Revised UoM Inflation Expectations",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-18|10:00|Revised UoM Inflation Expectations"
+    },
+    {
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "CB Leading Index m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-18|10:00|CB Leading Index m/m"
+    }
+  ]
+}

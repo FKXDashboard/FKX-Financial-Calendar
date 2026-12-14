@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0",
   "status": "CURRENT",
-  "generatedAt": "2026-12-06T17:56:36.110301-05:00",
-  "weekStart": "2026-12-06",
-  "weekEnd": "2026-12-12",
+  "generatedAt": "2026-12-13T23:22:25.243161-05:00",
+  "weekStart": "2026-12-13",
+  "weekEnd": "2026-12-19",
   "source": "Fair Economy via JSON",
   "diagnostics": [
     {
@@ -11,149 +11,177 @@
       "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "attempt": 1,
       "http": 200,
-      "bytes": 13879
+      "bytes": 17750
     }
   ],
   "events": [
     {
-      "dateTime": "2026-12-08T08:15:00-05:00",
+      "dateTime": "2026-12-14T08:30:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Musalem Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-14|08:30|FOMC Member Musalem Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T07:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|07:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T08:15:00-05:00",
       "category": "LABOR",
       "title": "ADP Weekly Employment Change",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-08|08:15|ADP Weekly Employment Change"
+      "eventKey": "2026-12-15|08:15|ADP Weekly Employment Change"
     },
     {
-      "dateTime": "2026-12-08T08:16:00-05:00",
-      "category": "LABOR",
-      "title": "ADP Weekly Employment Change",
+      "dateTime": "2026-12-15T08:30:00-05:00",
+      "category": "INFLATION",
+      "title": "Core PPI m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-08|08:16|ADP Weekly Employment Change"
+      "eventKey": "2026-12-15|08:30|Core PPI m/m"
     },
     {
-      "dateTime": "2026-12-08T08:30:00-05:00",
+      "dateTime": "2026-12-15T08:30:00-05:00",
+      "category": "INFLATION",
+      "title": "PPI m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|08:30|PPI m/m"
+    },
+    {
+      "dateTime": "2026-12-15T10:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|10:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-15T13:15:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Williams Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-15|13:15|FOMC Member Williams Speaks"
+    },
+    {
+      "dateTime": "2026-12-16T08:30:00-05:00",
       "category": "ACTIVITY",
-      "title": "Revised Nonfarm Productivity q/q",
+      "title": "Core Retail Sales m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-08|08:30|Revised Nonfarm Productivity q/q"
+      "eventKey": "2026-12-16|08:30|Core Retail Sales m/m"
     },
     {
-      "dateTime": "2026-12-08T08:30:00-05:00",
-      "category": "LABOR",
-      "title": "Revised Unit Labor Costs q/q",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-08|08:30|Revised Unit Labor Costs q/q"
-    },
-    {
-      "dateTime": "2026-12-08T08:30:00-05:00",
+      "dateTime": "2026-12-16T08:30:00-05:00",
       "category": "ACTIVITY",
-      "title": "Trade Balance",
+      "title": "Retail Sales m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-08|08:30|Trade Balance"
+      "eventKey": "2026-12-16|08:30|Retail Sales m/m"
     },
     {
-      "dateTime": "2026-12-09T10:00:00-05:00",
+      "dateTime": "2026-12-16T09:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Member Bowman Speaks",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:00|FOMC Member Bowman Speaks"
+    },
+    {
+      "dateTime": "2026-12-16T09:15:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Capacity Utilization Rate",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:15|Capacity Utilization Rate"
+    },
+    {
+      "dateTime": "2026-12-16T09:15:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Industrial Production m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:15|Industrial Production m/m"
+    },
+    {
+      "dateTime": "2026-12-16T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Flash Manufacturing PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:45|Flash Manufacturing PMI"
+    },
+    {
+      "dateTime": "2026-12-16T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Flash Services PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|09:45|Flash Services PMI"
+    },
+    {
+      "dateTime": "2026-12-16T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Business Inventories m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-16|10:00|Business Inventories m/m"
+    },
+    {
+      "dateTime": "2026-12-16T10:00:00-05:00",
       "category": "HOUSING",
-      "title": "Existing Home Sales",
+      "title": "NAHB Housing Market Index",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|10:00|Existing Home Sales"
+      "eventKey": "2026-12-16|10:00|NAHB Housing Market Index"
     },
     {
-      "dateTime": "2026-12-09T10:00:00-05:00",
-      "category": "ACTIVITY",
-      "title": "Final Wholesale Inventories m/m",
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "HOUSING",
+      "title": "Building Permits",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|10:00|Final Wholesale Inventories m/m"
+      "eventKey": "2026-12-17|08:30|Building Permits"
     },
     {
-      "dateTime": "2026-12-09T14:00:00-05:00",
-      "category": "FOMC / FED",
-      "title": "Federal Funds Rate",
+      "dateTime": "2026-12-17T08:30:00-05:00",
+      "category": "HOUSING",
+      "title": "Housing Starts",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|14:00|Federal Funds Rate"
+      "eventKey": "2026-12-17|08:30|Housing Starts"
     },
     {
-      "dateTime": "2026-12-09T14:00:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Economic Projections",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|14:00|FOMC Economic Projections"
-    },
-    {
-      "dateTime": "2026-12-09T14:00:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Statement",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|14:00|FOMC Statement"
-    },
-    {
-      "dateTime": "2026-12-09T14:30:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Press Conference",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-09|14:30|FOMC Press Conference"
-    },
-    {
-      "dateTime": "2026-12-10T08:30:00-05:00",
+      "dateTime": "2026-12-17T08:30:00-05:00",
       "category": "INFLATION",
-      "title": "Core CPI m/m",
+      "title": "Import Prices m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-10|08:30|Core CPI m/m"
+      "eventKey": "2026-12-17|08:30|Import Prices m/m"
     },
     {
-      "dateTime": "2026-12-10T08:30:00-05:00",
-      "category": "INFLATION",
-      "title": "Core CPI y/y",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-10|08:30|Core CPI y/y"
-    },
-    {
-      "dateTime": "2026-12-10T08:30:00-05:00",
-      "category": "INFLATION",
-      "title": "CPI m/m",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-10|08:30|CPI m/m"
-    },
-    {
-      "dateTime": "2026-12-10T08:30:00-05:00",
-      "category": "INFLATION",
-      "title": "CPI y/y",
-      "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-10|08:30|CPI y/y"
-    },
-    {
-      "dateTime": "2026-12-10T08:30:00-05:00",
+      "dateTime": "2026-12-17T08:30:00-05:00",
       "category": "LABOR",
       "title": "Unemployment Claims",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-10|08:30|Unemployment Claims"
+      "eventKey": "2026-12-17|08:30|Unemployment Claims"
     },
     {
-      "dateTime": "2026-12-11T09:40:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Member Barkin Speaks",
+      "dateTime": "2026-12-17T10:00:00-05:00",
+      "category": "HOUSING",
+      "title": "Pending Home Sales m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-11|09:40|FOMC Member Barkin Speaks"
+      "eventKey": "2026-12-17|10:00|Pending Home Sales m/m"
     },
     {
-      "dateTime": "2026-12-11T09:40:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Member Goolsbee Speaks",
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "CONSUMER",
+      "title": "Revised UoM Consumer Sentiment",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-11|09:40|FOMC Member Goolsbee Speaks"
+      "eventKey": "2026-12-18|10:00|Revised UoM Consumer Sentiment"
     },
     {
-      "dateTime": "2026-12-11T14:00:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Member Waller Speaks",
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "INFLATION",
+      "title": "Revised UoM Inflation Expectations",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-11|14:00|FOMC Member Waller Speaks"
+      "eventKey": "2026-12-18|10:00|Revised UoM Inflation Expectations"
     },
     {
-      "dateTime": "2026-12-11T14:15:00-05:00",
-      "category": "FOMC / FED",
-      "title": "FOMC Member Cook Speaks",
+      "dateTime": "2026-12-18T10:00:00-05:00",
+      "category": "ACTIVITY",
+      "title": "CB Leading Index m/m",
       "source": "FairEconomy-JSON",
-      "eventKey": "2026-12-11|14:15|FOMC Member Cook Speaks"
+      "eventKey": "2026-12-18|10:00|CB Leading Index m/m"
     }
   ]
 }
