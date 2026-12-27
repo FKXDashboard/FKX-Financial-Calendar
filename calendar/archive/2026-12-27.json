@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "2.0",
+  "status": "CURRENT",
+  "generatedAt": "2026-12-27T13:27:50.874859-05:00",
+  "weekStart": "2026-12-27",
+  "weekEnd": "2027-01-02",
+  "source": "Fair Economy via JSON",
+  "diagnostics": [
+    {
+      "route": "json",
+      "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "attempt": 1,
+      "http": 200,
+      "bytes": 4819
+    }
+  ],
+  "events": [
+    {
+      "dateTime": "2026-12-28T08:30:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Goods Trade Balance",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-28|08:30|Goods Trade Balance"
+    },
+    {
+      "dateTime": "2026-12-28T08:30:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Prelim Wholesale Inventories m/m",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-28|08:30|Prelim Wholesale Inventories m/m"
+    },
+    {
+      "dateTime": "2026-12-30T09:45:00-05:00",
+      "category": "ACTIVITY",
+      "title": "Chicago PMI",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-30|09:45|Chicago PMI"
+    },
+    {
+      "dateTime": "2026-12-30T14:00:00-05:00",
+      "category": "FOMC / FED",
+      "title": "FOMC Meeting Minutes",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-30|14:00|FOMC Meeting Minutes"
+    },
+    {
+      "dateTime": "2026-12-31T08:30:00-05:00",
+      "category": "LABOR",
+      "title": "Unemployment Claims",
+      "source": "FairEconomy-JSON",
+      "eventKey": "2026-12-31|08:30|Unemployment Claims"
+    }
+  ]
+}
